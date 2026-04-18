@@ -4,7 +4,7 @@
 
 
 
-🎉 **Accepted to CVPR 2026** 🎉
+🎉 **Accepted by CVPR 2026** 🎉
 
 [![Paper](https://img.shields.io/badge/Paper-arxiv%202026-b31b1b?style=for-the-badge)](https://arxiv.org/abs/2505.19459)
 [![Python](https://img.shields.io/badge/Python-3.8+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
